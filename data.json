@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "name": "Broccoli",
+        "price": 45
+    },
+    {
+        "id": 5,
+        "name": "data",
+        "price": 340
+    }
+]
